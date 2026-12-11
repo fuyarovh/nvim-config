@@ -5,7 +5,6 @@ vim.lsp.inlay_hint.enable(true)
 vim.lsp.enable('jdtls')
 vim.lsp.enable('intelephense')
 vim.lsp.enable('vue_ls')
-vim.lsp.enable('clangd')
 vim.lsp.enable('pyrefly')
 vim.lsp.enable('qmlls')
 vim.lsp.enable('clangd')
@@ -197,3 +196,12 @@ vim.filetype.add({
     },
   },
 })
+
+vim.lsp.enable("bashls")
+vim.lsp.enable("jsonls")
+vim.lsp.enable('fish_lsp')
+vim.lsp.enable("nil_ls")
+vim.lsp.enable("yamlls")
+vim.lsp.enable('docker_language_server')
+vim.lsp.enable("lemminx")
+vim.lsp.enable("systemd_lsp")

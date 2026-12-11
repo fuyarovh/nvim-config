@@ -1,3 +1,4 @@
 require("config.remap")
-require("config.variables")
 require("config.lsp")
+require("config.dap")
+require("config.oil")

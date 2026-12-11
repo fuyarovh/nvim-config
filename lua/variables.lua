@@ -20,3 +20,15 @@ vim.opt.updatetime = 50
 
 vim.opt.colorcolumn = "100"
 vim.wo.signcolumn = "yes"
+
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
+vim.opt.list = true
+vim.opt.inccommand = "split"
+vim.opt.hlsearch = true
+vim.opt.listchars = {
+	tab = '> ',
+	lead = '·',
+	nbsp = '␣'
+}
+vim.opt.termguicolors = true
